@@ -85,4 +85,30 @@ En este proyecto aplicare la metodología de modelos de procesos evolutivos, ya 
 
 La especificación, el desarrollo y la validación son actividades concurrentes que se realizan durante la implementación de las versiones hasta llegar al producto final.
 
+## Modelo de construcción de prototipos.
+
+Con frecuencia un cliente define un conjunto de objetivos generales para el software, pero no identifica los requisitos detallados de entrada, procesamiento o salida En otros casos, el responsable del desarrollo de software está inseguro de la eficacia de un algoritmo, de la adaptabilidad de un SO En estas y en otras situaciones un paradigma de construcción de prototipos puede ofrecer el mejor enfoque:
+
+## Comunicación:
+
+Con el modelo evolutivo podemos desarrollar el software solicitado mientras el cliente defina que requisitos quiere implementar para que el progreso del proyecto evolucione, este modelo usa prototipos los cuales ayudan a especificar los requerimientos iniciales. Estos prototipos son definidos a través de una comunicación con el participante definiéndose los objetivos generales y requerimientos.
+
+## Planeación Rápida.
+
+Se elaborará un calendario de actividades con forme se plantee el desarrollo del proyecto en el cual se dividirá en áreas el trabajo.
+
+•	Logística.
+
+•	Diseño.
+
+•	Desarrollo.
+
+•	Creación de la base de datos.
+
+•	Consultoría.
+
+Se presentarán avances cada semana y se harán reuniones un dia a la semana para presentar nuevas ideas de tecnologías e implementaciones para la finalización del proyecto.
+
+
+
 
