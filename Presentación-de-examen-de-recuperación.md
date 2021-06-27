@@ -79,4 +79,10 @@ Jonathan Cameros (Programador).
 
 A continuación, se describirán las funciones y responsabilidades de cada uno de los puestos en el equipo de desarrollo durante la fase inicio y elaboración del sistema, de acuerdo con los roles que desempeña cada participante del proyecto.
 
+# Metodología: Modelos de procesos evolutivos.
+
+En este proyecto aplicare la metodología de modelos de procesos evolutivos, ya que se caracterizan por permitirle al ingeniero desarrollar de manera repetitiva nuevas versiones de implementaciones en el software cada vez más completas, el propósito de este modelo está diseñado para diseñar software de una manera evolutiva o incremental. Los requisitos del usuario cambian durante el desarrollo inicial del proyecto y se hacen implementaciones de N versiones refinándola, exponiendo los comentarios del usuario para desarrollarse el sistema adecuado. 
+
+La especificación, el desarrollo y la validación son actividades concurrentes que se realizan durante la implementación de las versiones hasta llegar al producto final.
+
 
